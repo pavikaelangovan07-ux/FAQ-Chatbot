@@ -1,0 +1,64 @@
+{
+  "categories": {
+    "Python": [
+      {
+        "question": "What is Python?",
+        "answer": "Python is a high-level, interpreted programming language used in web development, automation, AI, and data science."
+      },
+      {
+        "question": "What are Python data types?",
+        "answer": "Python supports data types such as integers, floats, strings, booleans, lists, tuples, sets, and dictionaries."
+      },
+      {
+        "question": "What is a Python list?",
+        "answer": "A list is an ordered and mutable collection that can store multiple values."
+      },
+      {
+        "question": "What is a Python function?",
+        "answer": "A function is a reusable block of code designed to perform a particular task."
+      }
+    ],
+    "Artificial Intelligence": [
+      {
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence is a field of computer science that develops systems capable of performing tasks that normally require human intelligence."
+      },
+      {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI that allows computers to learn patterns from data."
+      },
+      {
+        "question": "What is Deep Learning?",
+        "answer": "Deep Learning is a subset of Machine Learning that uses multi-layered neural networks."
+      }
+    ],
+    "Data Science": [
+      {
+        "question": "What is Data Science?",
+        "answer": "Data Science combines statistics, programming, and domain knowledge to extract useful insights from data."
+      },
+      {
+        "question": "What is Data Analysis?",
+        "answer": "Data Analysis is the process of inspecting and interpreting data to discover useful information."
+      }
+    ],
+    "Technology": [
+      {
+        "question": "What is HTML?",
+        "answer": "HTML is a markup language used to structure content on web pages."
+      },
+      {
+        "question": "What is CSS?",
+        "answer": "CSS is used to style and design web pages."
+      },
+      {
+        "question": "What is GitHub?",
+        "answer": "GitHub is a platform used to host, manage, and collaborate on software projects using Git."
+      },
+      {
+        "question": "What is a Chatbot?",
+        "answer": "A chatbot is a software application that interacts with users through text or voice."
+      }
+    ]
+  }
+}
